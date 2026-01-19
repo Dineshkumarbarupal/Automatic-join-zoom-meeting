@@ -1,4 +1,4 @@
-# Zoom meating automate
+# Zoom meeting automate
 
 This is a tool that join zoom meeting automaticaly using selenium.
 
@@ -16,7 +16,7 @@ Automaticaly open chrome browser using selenium and detect the microphone and if
 First clone the Repository using 
 
 ```bash
-git clone 
+git clone https://github.com/Dineshkumarbarupal/Automatic-join-zoom-meeting.git
 cd zoom meeting auto join
 ```
 
