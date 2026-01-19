@@ -1,0 +1,12 @@
+# Virtual environment
+
+venv/
+
+# Build/dist
+
+build/
+dist/
+
+# PyInstaller
+
+*.spec
